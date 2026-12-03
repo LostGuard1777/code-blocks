@@ -8,9 +8,9 @@ public class ScriptBlock extends Block {
     this.connections = new ArrayList<>();
     this.script = script;
   }
-  public void connect(Block that) throws ConnectException {
+  public void connect(Block that) throws BlockConnectException {
     if (this.connections.size() == 1) {
-      throw new ConnectException("ScriptBlock objects support only one connection.", ScriptBlock.class);
+      throw new BlockConnectException("ScriptBlock objects support only one connection.", ScriptBlock.class);
     } else {
       this.connections.add(that);
     }

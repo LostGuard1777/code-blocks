@@ -9,9 +9,9 @@ public class IfBlock extends Block {
     this.connections = new ArrayList<>();
     this.test = test;
   }
-  public void connect(Block that) throws ConnectException {
+  public void connect(Block that) throws BlockConnectException {
     if (this.connections.size() >= 2) {
-      throw new ConnectException("IfBlock objects support exactly two connections.", IfBlock.class);
+      throw new BlockConnectException("IfBlock objects support exactly two connections.", IfBlock.class);
     } else {
       this.connections.add(that);
     }
