@@ -26,4 +26,8 @@ replay_pid*
 # target files
 target/
 
+# the license
 LICENSE
+
+# Main.java test files
+Main.java
